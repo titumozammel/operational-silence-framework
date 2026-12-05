@@ -486,7 +486,7 @@ Use a short record for a small reversible decision and a fuller one for conseque
 | Safeguards | Legitimate controls, Protective Friction, burden shifted elsewhere (No Externalized Fire), stop or reversal triggers |
 | Expected release | Hours or resource expected, with assumptions. At review, record the actual release and whether it was measured or estimated |
 | Destination and owner | Intended use, accountable owner, reassignment rule, review date |
-| Justified? | Was the expenditure warranted: Yes, Partly, No, or Unknown, with the evidence? |
+| Justified? | Was the capacity spent warranted: Yes, Partly, No, or Unknown, with the evidence? |
 | Covered? | Is next-cycle legitimate demand covered: Covered, Fragile, Not covered, or Unknown? Record this separately from Justified? |
 | Responsibility | Decision owner, implementation owner, reviewer, required authority, due dates |
 | Review | Implementation check; hours, quality, harms, restorations, application, and future-coverage measures |
