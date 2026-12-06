@@ -1,6 +1,6 @@
 # Operational Silence Framework (OSF)
 
-## Stop managing chaos. Start engineering silence.
+## What keeps creating the need for recurring work?
 
 **Md. Mozammel Hoque**  
 *Independent Management Researcher · Originator of Human Energy Economics (HEE)*
@@ -9,31 +9,33 @@
 **Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-**In 60 seconds.** Recurring work can continue for years simply because no one has asked whether it should. OSF asks that question first: should this work still exist, and if so, how should it change? If you remove it, follow where the freed capacity goes. Examine the evidence before you decide. Recurring work is not unnecessary merely because it takes time. → [Use it today](#use-it-today)
+**In 60 seconds.** Recurring work can continue for years simply because no one has asked whether it should. OSF asks that question first: should this work still exist, and if so, how should it change? If it is removed, where does the freed capacity go? The evidence can inform the decision. Recurring work is not unnecessary merely because it takes time. → [A situation to consider](#use-it-today)
 
-> **Status.** OSF comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** OSF comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**Start here:** **[Use it today](#use-it-today)** is the front door: a few questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
+**A possible starting point:** **[A situation to consider](#use-it-today)** is the front door: a few questions and a worked example. Other possible entry points include the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 OSF is readable on its own; cross-references exist because it is one of a family of companion frameworks, not a comprehensive method.
 
-## Use it today
+<a id="use-it-today"></a>
 
-You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+## A situation to consider
 
-**Use it when:** the same work keeps coming back (a weekly report, a repeated approval, rework, status chasing) and nobody can say clearly why.
+This short section offers questions and an invented example. It can be read independently of the rest of HEE.
 
-**Start with context:** When and how often does the recurring work arise, what is it, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+**Where it may fit:** the same work keeps coming back (a weekly report, a repeated approval, rework, status chasing) and nobody can say clearly why.
 
-**Ask:**
+**Context to consider:** When and how often does the recurring work arise, what is it, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+
+**Questions to consider:**
 
 1. What is the work, who does it, how often, and what is it for?
 2. Does the purpose still need it, in this amount? (Six tests: Necessary, Valuable, Proportionate, Designed, Recurring, Preventable.)
 3. What keeps creating it?
 
-**First step this week:** Pick one that keeps returning. Write what it is for and who needs it. Then ask what keeps creating it.
+**A possible first step:** One recurring item: what is it for, who needs it, and what keeps creating it?
 
-**You get:** a supported explanation of why the work recurs, what is still Unknown, and a small first step you can reverse. The decision on what to do with it can be taken further with [5R](https://github.com/titumozammel/5r-cascade-framework#use-it-today).
+**What you may find:** a supported explanation of why the work recurs, what is still Unknown, and a small first step you can reverse. The decision on what to do with it can be taken further with [5R](https://github.com/titumozammel/5r-cascade-framework#use-it-today).
 
 ### Explained by example **[Illustrative]**
 
@@ -55,9 +57,9 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **Where it does not fit:** if the work is a legal, safety, or quality duty, cost and frequency do not make it unnecessary. Test its purpose first (see the [constraint test](https://github.com/titumozammel/human-energy-enablement#test-the-constraint-before-changing-it)). Not every execution problem is a demand problem.
 
-**A useful next step:** before you act, check your decision against the four [Decision Point](#the-decision-point) assessments; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+The four [Decision Point](#the-decision-point) assessments offer another perspective. A brief review note could capture observations, changes and questions for the next cycle.
 
-**Go deeper:** [Diagnose](#diagnose-is-this-recurring-demand-and-is-it-unnecessary) · [One case from question to review](#one-case-from-question-to-review) · [Operational Silence Index](#operational-silence-index-osi)
+**Further exploration:** [Diagnose](#diagnose-is-this-recurring-demand-and-is-it-unnecessary) · [One case from question to review](#one-case-from-question-to-review) · [Operational Silence Index](#operational-silence-index-osi)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
 
@@ -70,19 +72,19 @@ Some of the work that fills a week keeps returning for reasons nobody has examin
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A way to ask whether recurring work is necessary, proportionate, and still serving its purpose | [Owner view: one page](#owner-view-one-page). Then skim: [Boundaries and architecture](#boundaries-and-architecture) | Ask for the demand decision record of the largest recurring workload: purpose, evidence, owner, review date, and the Justified? and Covered? judgments | 10 min |
-| **CEO, C-suite, and owners** | A view of recurring demand as something to question before it is optimized or automated | [Use it today](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [Justified expenditure, release, and future coverage](#justified-expenditure-release-and-future-coverage) | Choose one recurring report, approval, or chase and ask what purpose it serves | 15 min |
+| **CEO, C-suite, and owners** | A view of recurring demand as something to question before it is optimized or automated | [A situation to consider](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [Justified expenditure, release, and future coverage](#justified-expenditure-release-and-future-coverage) | Choose one recurring report, approval, or chase and ask what purpose it serves | 15 min |
 | **Operations managers and team leaders** | A practical route from recurring demand to a documented decision | [One case from question to review](#one-case-from-question-to-review), [Diagnose: is this recurring demand, and is it unnecessary](#diagnose-is-this-recurring-demand-and-is-it-unnecessary). Then skim: [Dispose: the 3C lens and the 5R cascade](#dispose-the-3c-lens-and-the-5r-cascade) | Log one week of a recurring demand: who asks, how often, at what cost | 25 min |
 | **Practitioners and consultants** | Three investigation routes—Diagnose, Establish, Verify—plus 3C/5R disposition guidance and a record that keeps Unknowns visible | [Investigate: choose the route](#investigate-choose-the-route), [Demand decision record](#demand-decision-record). Then skim: [Operational Silence Index (OSI)](#operational-silence-index-osi), [The OSF Value Test](#the-osf-value-test) | Use the demand decision record on one live case | 40 min |
 | **Researchers** | Open questions and how OSF could be tested | [Open questions](#research-agenda-and-tests), then [OSF: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#osf-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
-| **New to HEE** | What “operational silence” means and what it does not | [Use it today](#use-it-today), [The question OSF answers](#the-question-osf-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one recurring demand of your own | 10 min |
+| **New to HEE** | What “operational silence” means and what it does not | [A situation to consider](#use-it-today), [The question OSF answers](#the-question-osf-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one recurring demand of your own | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
 **Also useful for any role:** [The Decision Point](#the-decision-point) for judging a demand decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the OSF detail.
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Use it today](#use-it-today), then [The question OSF answers](#the-question-osf-answers).
+**For a brief visit,** [A situation to consider](#use-it-today) and then [The question OSF answers](#the-question-osf-answers) offer a possible starting point.
 
 **You can defer on a first reading:** the Operational Silence Index, the Related approaches note, and the Open questions, unless you are a practitioner or researcher. Read the evidence-status summary before applying the guidance.
 
@@ -132,7 +134,7 @@ Read the document in sequence only if useful. Follow the question map when you h
 5. **Before any hours are released, name where they go.** Give the capacity a use, an owner, and a review date, or it may be absorbed by subsequent demand without an explicit reassignment decision. **Reassignment must be a documented, visible decision, not something that happens by default.** Reabsorption is a proposed relationship, not an inevitable outcome.
 6. **Check next cycle.** Is the capacity you will need covered (Covered / Fragile / Not covered / Unknown)?
 
-**Ask your team for:** a [demand decision record](#demand-decision-record) with its evidence and what would change the decision; the numerator, base, and index together if the [OSI](#operational-silence-index-osi) is used.
+**Questions for a team conversation:** a [demand decision record](#demand-decision-record) with its evidence and what would change the decision; the numerator, base, and index together if the [OSI](#operational-silence-index-osi) is used.
 
 **Do not:** treat the OSI as a target or a ranking; count released hours as value; remove a control because it is costly or frequent.
 
@@ -140,9 +142,9 @@ What OSF has and has not shown is in the [evidence status](#status-and-evidence)
 
 ## Find your question
 
-| Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
-| Is this the right tool for my situation? | Choose a tool | All readers | [Use it today](#use-it-today): when to use OSF, three questions, and a worked example | Whether to use OSF or open another tool |
+| Is this the right tool for my situation? | Choose a tool | All readers | [A situation to consider](#use-it-today): when to use OSF, three questions, and a worked example | Whether to use OSF or open another tool |
 | What exactly does OSF help me decide? | Define scope | All readers | [Status and evidence](#status-and-evidence); [central question](#the-question-osf-answers) | Whether OSF is a suitable starting point |
 | Should we stop doing this recurring work, or change how we do it? | Select a disposition | Owner, manager | [Six tests](#diagnose-is-this-recurring-demand-and-is-it-unnecessary): necessary, valuable, proportionate, designed, recurring, preventable; then [5R](#dispose-the-3c-lens-and-the-5r-cascade): what to do with the demand | Remove, reduce, replace, re-engineer, retain, or investigate |
 | Is this really a demand problem, or missing capability, a blocked decision, or depleted energy? | Differential diagnosis | Practitioner, owner | [Evidence patterns](#diagnose-is-this-recurring-demand-and-is-it-unnecessary): which pattern points to demand, missing capability, a blocked decision, or depleted energy | Whether to use OSF, HEEn, development, or recovery |
@@ -158,7 +160,7 @@ What OSF has and has not shown is in the [evidence status](#status-and-evidence)
 | What does OSF add beyond Lean, process redesign, and failure demand? | Position the proposal | Researcher | [Related approaches](#theory-and-contribution) | Which contribution remains defensible |
 | Can two assessors classify the same recurring demand the same way? | Test reliability | Researcher | [Coding pack](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#necessity-coding-pack-and-first-reliability-check) | Whether the six tests can be used as a classification |
 | What would support, narrow, or falsify OSF? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
-| Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further) | Where to continue without reading every repository |
+| Which HEE repository should I read next? | Route onward | All readers | [Further exploration](#go-further) | Where to continue without reading every repository |
 | Is some of the work I am asked to do unnecessary? | Raise a work-demand question | Employees and team members | [Six tests](#diagnose-is-this-recurring-demand-and-is-it-unnecessary) and the [demand decision record](#demand-decision-record): what to describe and what evidence to bring | Whether to raise the question with the owner, and with what evidence |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
@@ -568,13 +570,15 @@ These questions are still open. Each needs a fair test before OSF can claim more
 - Is the Operational Silence Index a valid measure, and does its counted time match an independent time record?
 - Can readers find what they need faster in this guide?
 
-The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire OSF are in Research notes: [OSF: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#osf-research-agenda-and-tests). You do not need them to use OSF. To try OSF in your own setting now, use the learner exercise in [Go further](#go-further).
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire OSF are in Research notes: [OSF: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#osf-research-agenda-and-tests). You do not need them to use OSF. To try OSF in your own setting now, use the learner exercise in [Further exploration](#go-further).
 
 <a id="necessity-coding-pack-and-first-reliability-check"></a>
 The coding sheet and first reliability check are in Research notes: [OSF coding material](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#necessity-coding-pack-and-first-reliability-check).
 
 
-## Go further
+<a id="go-further"></a>
+
+## Further exploration
 
 Choose the destination that answers your next question. You need not read every repository.
 
